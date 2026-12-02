@@ -13,9 +13,9 @@ Compilers, systems, and food.
 
 <h2>Other stuff</h2>
 <ul>
-  <li>Software member on FRC 5113, works on AutoGen and our 2026 robot </li>
-  <li>Works with the LLVM Memory Safety Working Group</li>
+  <li>Software member on FRC 5113, works on AutoGen and our robots since 2024</li>
   <li>Dislikes C++, likes Rust. Yet seems to still use C++.</li>
+  <li>Favorite poem: Ozymandias (LOOK ON MY WORKS YE MIGHTY AND DESPAIR!)</li>
 </ul>
 
 <h2>
